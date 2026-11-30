@@ -701,7 +701,6 @@
               <td>${name}</td>
               <td class="ab__sp">${esc(r.species || "—")}</td>
               <td>${power}</td>
-              <td class="ab__src">${esc(r.source || "")}</td>
             </tr>`;
         })
         .join("");

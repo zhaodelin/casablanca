@@ -778,7 +778,7 @@ section[id]{scroll-margin-top:66px}
 
 .ab__table {
   width: 100%;
-  min-width: 720px;
+  min-width: 560px;
   border-collapse: collapse;
   font: 400 13px/1.6 var(--sans);
 }
