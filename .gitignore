@@ -1,7 +1,12 @@
-﻿.DS_Store
+.DS_Store
 Thumbs.db
 *.log
 __pycache__/
 *.pyc
 .venv/
 node_modules/
+
+# 微博登录 Cookie，绝不能进仓库
+.cookie.txt
+*.cookie.txt
+.cookies/
